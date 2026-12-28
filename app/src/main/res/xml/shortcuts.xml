@@ -1,0 +1,8 @@
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut android:shortcutId="add_software" android:enabled="true" android:icon="@drawable/ic_add" android:shortcutShortLabel="@string/add_software">
+        <intent android:action="de.local.softwareuebersicht.ADD_SOFTWARE" android:targetPackage="de.local.softwareuebersicht" android:targetClass="de.local.softwareuebersicht.MainActivity" />
+    </shortcut>
+    <shortcut android:shortcutId="add_device" android:enabled="true" android:icon="@drawable/ic_add" android:shortcutShortLabel="@string/add_device">
+        <intent android:action="de.local.softwareuebersicht.ADD_DEVICE" android:targetPackage="de.local.softwareuebersicht" android:targetClass="de.local.softwareuebersicht.MainActivity" />
+    </shortcut>
+</shortcuts>
