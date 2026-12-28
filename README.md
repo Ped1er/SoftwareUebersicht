@@ -2,6 +2,13 @@
 
 Android-App, die festhält, welche Software auf welchen Geräten läuft und was sie kostet. Alle Daten bleiben auf dem Gerät: Die App hat keine Internetberechtigung.
 
+> [!NOTE]
+> **Ein privates Projekt, vollständig mit KI entwickelt**
+>
+> Ich bin kein Entwickler. Diese App ist für meinen eigenen Alltag entstanden, und ihr Code wurde vollständig von einer KI (Claude) geschrieben. Ich teile sie gern, falls sie auch anderen nützt.
+>
+> Die Nutzung erfolgt auf eigene Verantwortung: Es gibt keine Garantie für Funktion, Richtigkeit oder Sicherheit und keinen Anspruch auf Support oder Updates. Sichere wichtige Daten bitte regelmäßig.
+
 <img src="docs/uebersicht.png" width="240" alt="Übersicht mit Geräten und Ausgaben">
 <img src="docs/software.png" width="240" alt="Liste der Software">
 <img src="docs/statistik.png" width="240" alt="Statistik mit anstehenden Zahlungen">
